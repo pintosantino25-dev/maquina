@@ -70,3 +70,4 @@
 ## Entregables previos
 - `entregables/estrategia/plan-12-meses-v1.md` — plan completo a 12 meses.
 - `entregables/contenido/reels-guiones-1-10.md` — guiones de los primeros 10 reels.
+- `entregables/estrategia/sprint-30-dias.md` — sprint "Fiestas ZAIX" (5 dic 2026 → 3 ene 2027): 15 pedidos, oferta del mes, plan S1–S4 y tareas del equipo.
