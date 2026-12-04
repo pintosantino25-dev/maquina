@@ -1,0 +1,2 @@
+"fecha","cliente","origen","reel o pieza","minutos hasta responder (opcional)","notas","¿compró? (auto)","estado (auto)","semana (auto)"
+"","","","","","","=ARRAYFORMULA(IF(B2:B="""";"""";IF(COUNTIFS(pedidos!B2:B;B2:B;pedidos!K2:K;"">=""&A2:A)>0;""sí"";""no"")))","=ARRAYFORMULA(IF(B2:B="""";"""";IF(G2:G=""sí"";""sí"";IF(TODAY()-A2:A>=7;""no"";""pendiente""))))","=ARRAYFORMULA(IF(A2:A="""";"""";IF(A2:A<DATE(2026;12;5);""previo"";IF(A2:A>DATE(2027;1;3);""post"";IF(A2:A<DATE(2026;12;7);""S1"";""S""&(INT((A2:A-DATE(2026;12;7))/7)+1))))))"
