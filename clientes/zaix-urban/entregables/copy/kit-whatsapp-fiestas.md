@@ -121,8 +121,10 @@ Pasame estos datos y lo dejo listo 📦
 3️⃣ En la barbería o en otro negocio (¿cuál?)
 4️⃣ Me lo pasó un amigo
 5️⃣ Ya te había comprado
+
+Si fue por un video, ¿te acordás cuál? 🎥
 ```
-> **Cómo anotarlo en la planilla:** 1 → `BIO` · 2 → `TIKTOK` · 3 → el código del negocio (`BARBER`, `FUTBOL`, `GYM`, `TATTOO`, `FUTBOL2`, `GYM2`, `TATTOO2`, `URBANO`) · 4 → `RECOMENDADO` · 5 → `CLIENTE`. Si el mensaje ya llegó con un código al final entre paréntesis (ej. `(BARBER)`), no hace falta preguntar: anotá ese.
+> **Cómo anotarlo en la planilla:** si nombra un video, anotalo en la columna "reel que lo trajo". 1 → `BIO` · 2 → `TIKTOK` · 3 → el código del negocio (`BARBER`, `FUTBOL`, `GYM`, `TATTOO`, `FUTBOL2`, `GYM2`, `TATTOO2`, `URBANO`) · 4 → `RECOMENDADO` · 5 → `CLIENTE`. Si el mensaje ya llegó con un código al final entre paréntesis (ej. `(BARBER)`), no hace falta preguntar: anotá ese.
 
 ### Mensaje automático de ausencia (opcional)
 Herramientas para la empresa → Mensaje de ausencia → fuera del horario.
