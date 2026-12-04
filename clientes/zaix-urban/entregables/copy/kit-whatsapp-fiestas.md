@@ -17,8 +17,8 @@ Cuando completes esta tabla, reemplazá el mismo dato en todo el archivo (y en `
 | Precio Combo Regalo (2 remeras) | `[confirmar]` | Falta |
 | Precio Conjunto Verano (remera + short) | `[confirmar]` | Falta |
 | Precio Una para estrenar (1 remera) | `[confirmar]` | Falta (hoy se habla de ~$15.000, sin confirmar) |
-| Cupo de cortes en @sangredebarrio22 y hasta qué fecha | `[confirmar]` | Falta |
-| Aliados nuevos: nombre, beneficio, código | `[confirmar]` | Lo cierra `crecimiento` entre el 14 y el 16/12 |
+| Cupo de cortes en @sangredebarrio22 y hasta qué fecha | 10 cortes, canje hasta el 31/1 | Propuesta de `crecimiento`. `[confirmar]` con la barbería |
+| Aliados nuevos: nombre y beneficio | `[confirmar]` | Ian los cierra del 14 al 16/12. Códigos ya definidos en `crecimiento/aliados-fiestas.md` §4: `FUTBOL`, `GYM`, `TATTOO` (+ reservas) |
 | Talles disponibles | `[confirmar]` | Los reels dicen S a XL, sin confirmar |
 | Cómo entregás, costo y demora del envío en CABA | `[confirmar]` | Falta |
 | Corte Navidad (pagado hasta) | lun 21/12 | Supuesto. `[confirmar]` |
@@ -82,6 +82,7 @@ Te queda así 👇
 
 ¿Te lo reservo? Apenas me pasás el comprobante, lo separo y coordinamos el envío 📦
 ```
+> Si es Combo Salimos: cuando paga, mandale el vale numerado del beneficio que eligió (texto en `crecimiento/aliados-fiestas.md` §4) y avisale al aliado.
 
 ### `/cambio` · Cambio de talle
 ```
@@ -121,7 +122,7 @@ Pasame estos datos y lo dejo listo 📦
 4️⃣ Me lo pasó un amigo
 5️⃣ Ya te había comprado
 ```
-> **Cómo anotarlo en la planilla:** 1 → `BIO` · 2 → `TIKTOK` · 3 → `BARBER` o el código del aliado · 4 → `RECOMENDADO` · 5 → `CLIENTE`. Si el mensaje ya llegó con un código entre corchetes (ej. `[BARBER]`), no hace falta preguntar: anotá ese.
+> **Cómo anotarlo en la planilla:** 1 → `BIO` · 2 → `TIKTOK` · 3 → el código del negocio (`BARBER`, `FUTBOL`, `GYM`, `TATTOO`, `FUTBOL2`, `GYM2`, `TATTOO2`, `URBANO`) · 4 → `RECOMENDADO` · 5 → `CLIENTE`. Si el mensaje ya llegó con un código al final entre paréntesis (ej. `(BARBER)`), no hace falta preguntar: anotá ese.
 
 ### Mensaje automático de ausencia (opcional)
 Herramientas para la empresa → Mensaje de ausencia → fuera del horario.
