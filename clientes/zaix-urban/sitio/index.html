@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ZAIX · Combos de Fiestas en CABA</title>
+<!-- Description y OG son estáticos (Instagram/WhatsApp no corren JS). Cuando se confirme el precio
+     de $45.000, cambiar por las versiones con precio del copy (ver notas: entregables/web/catalogo-link-bio.md). -->
+<meta name="description" content="Remeras ZAIX en combos para las fiestas, con corte gratis en @sangredebarrio22. Envíos en CABA. Pedila por WhatsApp.">
+<meta name="theme-color" content="#0D0D0D">
+<link rel="canonical" href="https://zaix-urban.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="ZAIX.URBAN">
+<meta property="og:url" content="https://zaix-urban.vercel.app/">
+<meta property="og:title" content="Combos de Fiestas ZAIX 🔥">
+<meta property="og:description" content="Remeras ZAIX en combos para las fiestas + corte gratis en la barbería 💈 Envíos en CABA. Pedila por WhatsApp 📲">
+<meta property="og:image" content="https://zaix-urban.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ZAIX · Combos de Fiestas · Envíos en CABA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          tinta: '#0D0D0D',   // fondo (kit visual de contenido, provisorio)
+          carbon: '#171717',
+          linea: '#2A2A2A',
+          rojo: '#E10600',    // acento: solo precios y detalles
+          wa: '#25D366',      // botones de WhatsApp
+        },
+        fontFamily: {
+          display: ['Anton', 'Impact', 'Arial Narrow', 'sans-serif'],
+          sans: ['Montserrat', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+<style>
+  /* Crítico: se aplica aunque Tailwind tarde en cargar */
+  html { background: #0D0D0D; }
+  body { margin: 0; background: #0D0D0D; color: #fff; font-family: Montserrat, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  [hidden] { display: none !important; }
+  .placeholder-foto {
+    background:
+      radial-gradient(120% 80% at 85% 0%, rgba(225,6,0,.35) 0%, rgba(225,6,0,0) 55%),
+      linear-gradient(160deg, #1d1d1d 0%, #111 60%, #0a0a0a 100%);
+  }
+  .grano { background-image: radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px); background-size: 3px 3px; }
+  .es-preview { outline: 2px dashed #facc15; outline-offset: 2px; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ClothingStore",
+  "name": "ZAIX.URBAN",
+  "description": "Streetwear de barrio, CABA. Remeras ZAIX en algodón premium.",
+  "url": "https://zaix-urban.vercel.app/",
+  "areaServed": "Ciudad Autónoma de Buenos Aires",
+  "sameAs": ["https://www.instagram.com/zaix.urban/"]
+}
+</script>
+</head>
+
+<body class="bg-tinta text-white font-sans antialiased">
+
+<!-- ================================================================
+     CONFIG: todo lo que se edita está en el <script> del final,
+     en el objeto ZAIX (número de WhatsApp, precios, datos a confirmar).
+     ================================================================ -->
+
+<div id="aviso-preview" hidden class="bg-yellow-300 text-black text-xs font-semibold text-center px-4 py-2">
+  Vista previa interna: lo marcado en amarillo todavía no está confirmado y no se ve en la página publicada.
+</div>
+
+<div class="mx-auto max-w-6xl px-4 sm:px-6">
+
+  <!-- Logo -->
+  <header class="flex items-center justify-between pt-4 pb-2">
+    <a href="./" class="font-display text-3xl tracking-wide leading-none" aria-label="ZAIX.URBAN, inicio">ZAIX<span class="text-rojo">.</span><span class="text-base align-top text-white/70">URBAN</span></a>
+    <a href="https://www.instagram.com/zaix.urban/" class="text-xs font-semibold text-white/70 hover:text-white underline-offset-4 hover:underline" rel="noopener">@zaix.urban</a>
+  </header>
+
+  <!-- ===================== BLOQUE 1 · ARRIBA ===================== -->
+  <section id="inicio" class="pt-2 pb-10 md:pt-10 md:pb-16 md:grid md:grid-cols-2 md:gap-10 md:items-center">
+    <div>
+      <p id="etiqueta" class="inline-block bg-rojo text-white text-[11px] sm:text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-sm">Combos de Fiestas · del 11/12 al 31/12</p>
+      <p id="banner-fin" hidden class="bg-white text-tinta text-sm font-semibold px-3 py-2 rounded-md">Los Combos de Fiestas terminaron el 31/12. Escribinos y te contamos qué hay en enero 📲</p>
+
+      <h1 id="titular" class="font-display uppercase text-[2.6rem] leading-[1.02] sm:text-6xl lg:text-7xl mt-3">Fiestas con ropa nueva y corte fresco 💈🔥</h1>
+
+      <p id="bajada" class="mt-3 text-[15px] sm:text-lg text-white/80 font-medium leading-snug max-w-xl">Remeras ZAIX en algodón premium, con el precio a la vista y envíos en CABA. Elegís el combo, nos escribís y listo.</p>
+    </div>
+
+    <!-- Tarjeta destacada · Combo Salimos -->
+    <div class="mt-5 md:mt-0 rounded-2xl border border-linea bg-carbon p-4 sm:p-6 shadow-2xl shadow-black/40">
+      <p class="font-display uppercase text-2xl sm:text-3xl tracking-wide">Combo Salimos</p>
+      <p class="mt-1 text-lg font-bold">3 remeras<span data-precio-linea="salimos" hidden> · <span data-precio="salimos" class="text-rojo font-display text-3xl align-middle tracking-wide"></span></span></p>
+      <p data-solo-barberia class="mt-1 font-semibold">+ corte gratis en @sangredebarrio22 💈</p>
+      <p class="mt-2 text-sm text-white/70 leading-snug"><span data-cupo-hero hidden></span><span id="validez-hero">Vale hasta el 31/12 o hasta que se terminen los cortes o el stock.</span></p>
+
+      <a data-wa data-wa-combo="salimos" data-wa-ubicacion="hero"
+         href="https://wa.me/?text=Hola%20ZAIX%20%F0%9F%91%8B%20Vengo%20de%20la%20p%C3%A1gina%20Quiero%20el%20Combo%20Salimos%20(WEB)"
+         class="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-wa px-5 py-4 text-base sm:text-lg font-extrabold text-black hover:brightness-95 active:scale-[.99] transition focus:outline-none focus-visible:ring-4 focus-visible:ring-white/60"
+         target="_blank" rel="noopener">Pedila por WhatsApp 📲</a>
+
+      <p class="mt-2 text-center text-xs text-white/60">Envíos en CABA 🛵<span data-horario hidden></span></p>
+    </div>
+  </section>
+
+  <!-- ===================== BLOQUE 2 · COMBOS ===================== -->
+  <section id="combos" class="py-10 border-t border-linea" aria-labelledby="t-combos">
+    <h2 id="t-combos" class="font-display uppercase text-4xl sm:text-5xl">Elegí tu combo 👇</h2>
+    <p class="mt-2 text-sm sm:text-base text-white/70 max-w-2xl">Del 11/12 al 31/12, o hasta que se termine el stock o el cupo de cortes. Lo que pase primero.</p>
+
+    <div id="grilla-combos" class="mt-6 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+
+      <!-- Tarjeta 1 · Combo Salimos -->
+      <article data-combo="salimos" class="flex flex-col rounded-2xl border border-linea bg-carbon overflow-hidden">
+        <div data-foto="salimos" data-prendas="3" class="aspect-[4/3] sm:aspect-[4/5]"></div>
+        <div class="flex flex-1 flex-col p-4">
+          <h3 class="font-display uppercase text-2xl tracking-wide">Combo Salimos 🔥</h3>
+          <p class="font-semibold text-white/80">3 remeras</p>
+          <p data-precio-linea="salimos" hidden class="font-display text-4xl text-rojo tracking-wide mt-1" data-precio="salimos"></p>
+          <p id="salimos-beneficio" data-solo-barberia class="mt-3 text-sm font-semibold">+ Corte gratis en @sangredebarrio22 💈</p>
+          <p class="mt-1 text-sm text-white/70">Para armarte el ropero del verano de una.</p>
+          <div class="mt-auto pt-4">
+            <a data-wa data-wa-combo="salimos" data-wa-ubicacion="tarjeta" href="https://wa.me/?text=Hola%20ZAIX%20%F0%9F%91%8B%20Vengo%20de%20la%20p%C3%A1gina%20Quiero%20el%20Combo%20Salimos%20(WEB)" target="_blank" rel="noopener"
+               class="flex w-full items-center justify-center rounded-xl bg-wa px-3 py-3.5 text-[15px] xl:text-sm font-extrabold whitespace-nowrap text-black hover:brightness-95 transition focus:outline-none focus-visible:ring-4 focus-visible:ring-white/60">Pedila por WhatsApp 📲</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tarjeta 2 · Combo Regalo -->
+      <article data-combo="regalo" class="flex flex-col rounded-2xl border border-linea bg-carbon overflow-hidden">
+        <div data-foto="regalo" data-prendas="2" class="aspect-[4/3] sm:aspect-[4/5]"></div>
+        <div class="flex flex-1 flex-col p-4">
+          <h3 class="font-display uppercase text-2xl tracking-wide">Combo Regalo 🎁</h3>
+          <p class="font-semibold text-white/80">2 remeras</p>
+          <p data-precio-linea="regalo" hidden class="font-display text-4xl text-rojo tracking-wide mt-1" data-precio="regalo"></p>
+          <p class="mt-3 text-sm text-white/70">Una para regalar y otra para vos. La de regalo va en bolsa cerrada con tarjeta "Para / De".</p>
+          <div class="mt-auto pt-4">
+            <a data-wa data-wa-combo="regalo" data-wa-ubicacion="tarjeta" href="https://wa.me/?text=Hola%20ZAIX%20%F0%9F%91%8B%20Vengo%20de%20la%20p%C3%A1gina%20Quiero%20el%20Combo%20Regalo%20%F0%9F%8E%81%20(WEB)" target="_blank" rel="noopener"
+               class="flex w-full items-center justify-center rounded-xl bg-wa px-3 py-3.5 text-[15px] xl:text-sm font-extrabold whitespace-nowrap text-black hover:brightness-95 transition focus:outline-none focus-visible:ring-4 focus-visible:ring-white/60">Pedila por WhatsApp 📲</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tarjeta 3 · Conjunto Verano -->
+      <article data-combo="verano" class="flex flex-col rounded-2xl border border-linea bg-carbon overflow-hidden">
+        <div data-foto="verano" data-prendas="conjunto" class="aspect-[4/3] sm:aspect-[4/5]"></div>
+        <div class="flex flex-1 flex-col p-4">
+          <h3 class="font-display uppercase text-2xl tracking-wide">Conjunto Verano ☀️</h3>
+          <p class="font-semibold text-white/80">Remera + short</p>
+          <p data-precio-linea="verano" hidden class="font-display text-4xl text-rojo tracking-wide mt-1" data-precio="verano"></p>
+          <p id="verano-texto" class="mt-3 text-sm text-white/70">Remera de tela fresca y liviana + short, para salir con 35°.</p>
+          <div class="mt-auto pt-4">
+            <a data-wa data-wa-combo="verano" data-wa-ubicacion="tarjeta" href="https://wa.me/?text=Hola%20ZAIX%20%F0%9F%91%8B%20Vengo%20de%20la%20p%C3%A1gina%20Quiero%20el%20Conjunto%20Verano%20%E2%98%80%EF%B8%8F%20(WEB)" target="_blank" rel="noopener"
+               class="flex w-full items-center justify-center rounded-xl bg-wa px-3 py-3.5 text-[15px] xl:text-sm font-extrabold whitespace-nowrap text-black hover:brightness-95 transition focus:outline-none focus-visible:ring-4 focus-visible:ring-white/60">Pedila por WhatsApp 📲</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tarjeta 4 · Una para estrenar -->
+      <article data-combo="una" class="flex flex-col rounded-2xl border border-linea bg-carbon overflow-hidden">
+        <div data-foto="una" data-prendas="1" class="aspect-[4/3] sm:aspect-[4/5]"></div>
+        <div class="flex flex-1 flex-col p-4">
+          <h3 class="font-display uppercase text-2xl tracking-wide">Una para estrenar 👕</h3>
+          <p class="font-semibold text-white/80">1 remera</p>
+          <p data-precio-linea="una" hidden class="font-display text-4xl text-rojo tracking-wide mt-1" data-precio="una"></p>
+          <p class="mt-3 text-sm text-white/70">Para estrenar en las fiestas o para regalar. Si es regalo, avisanos y va con empaque.</p>
+          <p id="amigo-invisible" hidden class="mt-1 text-sm font-semibold">Entra en el amigo invisible 🎁</p>
+          <div class="mt-auto pt-4">
+            <a data-wa data-wa-combo="una" data-wa-ubicacion="tarjeta" href="https://wa.me/?text=Hola%20ZAIX%20%F0%9F%91%8B%20Vengo%20de%20la%20p%C3%A1gina%20Quiero%20Una%20para%20estrenar%20%F0%9F%91%95%20(WEB)" target="_blank" rel="noopener"
+               class="flex w-full items-center justify-center rounded-xl bg-wa px-3 py-3.5 text-[15px] xl:text-sm font-extrabold whitespace-nowrap text-black hover:brightness-95 transition focus:outline-none focus-visible:ring-4 focus-visible:ring-white/60">Pedila por WhatsApp 📲</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== BLOQUE 3 · TALLES ===================== -->
+  <section id="talles" class="py-10 border-t border-linea md:grid md:grid-cols-2 md:gap-10" aria-labelledby="t-talles">
+    <div>
+      <h2 id="t-talles" class="font-display uppercase text-4xl sm:text-5xl">¿M o L? 📏</h2>
+      <p class="mt-3 text-lg font-semibold">M te queda al cuerpo. L te queda oversize.</p>
+      <p id="talles-disponibles" hidden class="mt-1 text-white/70"></p>
+      <a data-wa data-wa-combo="talle" data-wa-ubicacion="talles" href="https://wa.me/?text=Hola%20ZAIX%20%F0%9F%91%8B%20Vengo%20de%20la%20p%C3%A1gina%20Quiero%20que%20me%20ayuden%20con%20el%20talle.%20Mido%20___%20y%20peso%20___%20(WEB)" target="_blank" rel="noopener"
+         class="mt-5 inline-block font-semibold text-wa underline underline-offset-4 decoration-2 hover:text-white">¿Seguís dudando? Mandanos tu altura y tu peso por WhatsApp y te decimos cuál 📲</a>
+    </div>
+    <div id="tabla-talles" hidden class="mt-6 md:mt-0">
+      <div class="overflow-hidden rounded-xl border border-linea">
+        <table class="w-full text-left text-sm">
+          <caption class="sr-only">Medidas de la prenda estirada sobre la mesa, en centímetros</caption>
+          <thead class="bg-carbon text-white/70">
+            <tr><th scope="col" class="px-3 py-2 font-semibold">Talle</th><th scope="col" class="px-3 py-2 font-semibold">Ancho de pecho (axila a axila)</th><th scope="col" class="px-3 py-2 font-semibold">Largo (hombro a ruedo)</th></tr>
+          </thead>
+          <tbody id="tabla-talles-cuerpo" class="divide-y divide-linea"></tbody>
+        </table>
+      </div>
+      <p class="mt-2 text-xs text-white/60">Medidas de la prenda estirada sobre la mesa, en cm.</p>
+      <p class="mt-2 text-sm text-white/80">Medí una remera tuya que te quede bien, de axila a axila, y compará.</p>
+    </div>
+  </section>
+
+  <!-- ============ BLOQUE 4 · CÓMO COMPRAR, ENVÍOS, FECHAS, PAGO, CAMBIOS ============ -->
+  <section id="como-comprar" class="py-10 border-t border-linea" aria-labelledby="t-comprar">
+    <h2 id="t-comprar" class="font-display uppercase text-4xl sm:text-5xl">Cómo comprar en 3 pasos</h2>
+    <ol class="mt-5 grid gap-3 sm:grid-cols-3">
+      <li class="rounded-xl border border-linea bg-carbon p-4"><span class="font-display text-3xl text-rojo">1.</span><p class="mt-1 font-medium">Elegí tu combo y tocá "Pedila por WhatsApp 📲".</p></li>
+      <li class="rounded-xl border border-linea bg-carbon p-4"><span class="font-display text-3xl text-rojo">2.</span><p class="mt-1 font-medium">Decinos tu talle (o tu altura y peso) y tu barrio.</p></li>
+      <li class="rounded-xl border border-linea bg-carbon p-4"><span class="font-display text-3xl text-rojo">3.</span><p class="mt-1 font-medium">Pagás por transferencia o Mercado Pago y te llega a casa 🛵</p></li>
+    </ol>
+
+    <div class="mt-6 grid gap-3 sm:grid-cols-2">
+      <div class="rounded-xl border border-linea p-4">
+        <h3 class="font-display uppercase text-xl tracking-wide">Envíos</h3>
+        <p class="mt-1 font-semibold">Envíos en CABA 🛵</p>
+        <p id="envio-detalle" class="text-sm text-white/70">El costo te lo pasamos por WhatsApp según tu barrio.</p>
+      </div>
+
+      <div id="bloque-fechas" hidden class="rounded-xl border border-linea p-4">
+        <h3 class="font-display uppercase text-xl tracking-wide">Fechas de corte</h3>
+        <p id="corte-navidad" hidden class="mt-1 text-sm font-medium"></p>
+        <p id="corte-anionuevo" hidden class="mt-1 text-sm font-medium"></p>
+      </div>
+
+      <div class="rounded-xl border border-linea p-4">
+        <h3 class="font-display uppercase text-xl tracking-wide">Formas de pago</h3>
+        <p class="mt-1 font-medium">Transferencia o link de Mercado Pago 💸</p>
+      </div>
+
+      <div id="bloque-cambio" hidden class="rounded-xl border border-linea p-4">
+        <h3 class="font-display uppercase text-xl tracking-wide">Cambio de talle</h3>
+        <p class="mt-1 font-semibold">¿No te va el talle? Te la cambiamos 🔄</p>
+        <p id="cambio-condiciones" class="text-sm text-white/70"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BLOQUE 5 · ALIADOS ===================== -->
+  <section id="aliados" class="py-10 border-t border-linea" aria-labelledby="t-aliados">
+    <h2 id="t-aliados" class="font-display uppercase text-3xl sm:text-5xl">Con el Combo Salimos, te llevás un beneficio en el barrio 💈</h2>
+    <ul id="lista-aliados" class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4"></ul>
+    <p class="mt-4 text-sm text-white/80 max-w-2xl">Cuando pagás, te mandamos por WhatsApp un vale con número a tu nombre. Lo mostrás en el local y listo.</p>
+    <p id="aliados-canje" hidden class="mt-1 text-sm text-white/70"></p>
+  </section>
+
+  <!-- ===================== BLOQUE 6 · FOTOS DE CLIENTES ===================== -->
+  <section id="clientes" hidden class="py-10 border-t border-linea" aria-labelledby="t-clientes">
+    <h2 id="t-clientes" class="font-display uppercase text-4xl sm:text-5xl">Ya la tienen puesta 👑</h2>
+    <p class="mt-2 text-xs text-white/60">Fotos de clientes, compartidas con su permiso.</p>
+    <div id="grilla-clientes" class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4"></div>
+  </section>
+
+  <!-- ===================== BLOQUE 7 · PIE ===================== -->
+  <footer class="py-10 border-t border-linea text-sm text-white/70">
+    <p class="font-semibold text-white">ZAIX.URBAN · Streetwear de barrio, CABA</p>
+    <p class="mt-1">Instagram <a href="https://www.instagram.com/zaix.urban/" rel="noopener" class="underline underline-offset-4 hover:text-white">@zaix.urban</a><span id="pie-tiktok" hidden> · TikTok <a id="pie-tiktok-link" href="#" rel="noopener" class="underline underline-offset-4 hover:text-white"></a></span></p>
+  </footer>
+</div>
+
+<script>
+/* =====================================================================
+   CONFIG ZAIX · lo único que hay que editar
+   ---------------------------------------------------------------------
+   Regla: cada dato "a confirmar" es { valor, confirmado }.
+   La página SOLO muestra un dato si confirmado: true (y tiene valor).
+   Si no, oculta la línea según el copy (entregables/copy/pagina-catalogo-y-perfil.md).
+   Para revisar cómo quedaría con todo: abrir la página con ?preview=1
+   ===================================================================== */
+const ZAIX = {
+  // Número de WhatsApp de ZAIX: solo dígitos, con 549 + característica sin 0 ni 15.
+  // Ej.: 11 2345-6789 -> "5491123456789".  [confirmar]  Vacío = WhatsApp pide elegir contacto.
+  whatsapp: '',
+
+  // URL pública (la usan los QR y el og:image). Provisoria hasta publicar.
+  urlBase: 'https://zaix-urban.vercel.app',
+
+  // Precios en pesos, sin puntos.
+  precios: {
+    salimos: { valor: 45000, confirmado: false }, // precio del combo que ya funcionó; Ian confirma que se repite
+    regalo:  { valor: null,  confirmado: false },
+    verano:  { valor: null,  confirmado: false },
+    una:     { valor: null,  confirmado: false }, // se habla de ~15.000, sin confirmar
+  },
+
+  barberia: {
+    activa: true,             // false si se cae el acuerdo con @sangredebarrio22 (cambia al titular C)
+    cortesDisponibles: true,  // false cuando se termine el cupo de cortes
+    barrio: { valor: null,   confirmado: false },
+    cupo:   { valor: 10,     confirmado: false }, // propuesta de crecimiento
+  },
+
+  // Canje de los vales en los aliados. Ej.: dias "de lunes a sábado", hasta "31/1".
+  canje: {
+    dias:  { valor: null,  confirmado: false },
+    hasta: { valor: '31/1', confirmado: false },
+  },
+
+  // Aliados nuevos: se muestran solo los que tengan confirmado: true.
+  aliados: [
+    { tipo: 'Fútbol 5',            nombre: '', beneficio: '', confirmado: false },
+    { tipo: 'Gimnasio',            nombre: '', beneficio: '', confirmado: false },
+    { tipo: 'Estudio de tatuajes', nombre: '', beneficio: '', confirmado: false },
+  ],
+  // Texto corto para la tarjeta del Combo Salimos cuando haya aliados nuevos.
+  // Ej.: "1 semana gratis en el gimnasio". Se arma: "+ Un beneficio en un negocio del barrio: corte gratis en @sangredebarrio22 💈 o <esto>."
+  beneficioAliadosNuevos: { valor: null, confirmado: false },
+  // Nombre del espacio para src=urbano (comodín). Sin confirmar dice "un negocio del barrio 🤝".
+  urbanoNombre: { valor: null, confirmado: false },
+
+  talles: {
+    disponibles: { valor: 'S a XL', confirmado: false },
+    // Medidas en cm de la prenda estirada: { S: [pecho, largo], M: [..], L: [..], XL: [..] }
+    medidas: { valor: null, confirmado: false },
+  },
+
+  envio: {
+    como:  { valor: null, confirmado: false }, // ej. "Te lo llevamos en moto"
+    costo: { valor: null, confirmado: false }, // en pesos, ej. 3000
+    dias:  { valor: null, confirmado: false }, // ej. "1 a 2"
+  },
+
+  fechasCorte: {
+    navidad:   { valor: 'lunes 21/12',  confirmado: false },
+    anioNuevo: { valor: 'martes 29/12', confirmado: false },
+  },
+
+  // Condiciones del cambio de talle. Sin esto se oculta todo el bloque "Cambio de talle".
+  cambio:  { valor: null, confirmado: false }, // ej. "Sin uso y dentro de los 7 días. El envío del cambio lo pagás vos."
+  horario: { valor: null, confirmado: false }, // ej. "de 10 a 20 h"
+  tiktok:  { valor: null, confirmado: false }, // sin @, ej. "zaix.urban"
+
+  shortFresco:    { valor: true, confirmado: false }, // ¿el short también es de tela fresca y liviana?
+  amigoInvisible: { valor: true, confirmado: false }, // ¿el precio de "Una para estrenar" entra en los topes del amigo invisible?
+
+  // Fotos (carpeta img/). null = placeholder. Ver notas para nombres y medidas.
+  fotos: {
+    salimos: null, // 'img/combo-salimos.jpg'
+    regalo:  null, // 'img/combo-regalo.jpg'
+    verano:  null, // 'img/conjunto-verano.jpg'
+    una:     null, // 'img/una-para-estrenar.jpg'
+  },
+  // Fotos de clientes con permiso. El bloque aparece con 3 o más. Ej.: { src: 'img/clientes/cliente-01.jpg', alt: 'Cliente con remera ZAIX negra' }
+  fotosClientes: [],
+
+  // Fechas del sprint (hora de Buenos Aires). Cambian solas el texto de la página.
+  fases: {
+    ocultarNavidadDesde: '2026-12-22',
+    anioNuevoDesde:      '2026-12-27',
+    ocultarAnioNuevoDesde: '2026-12-30',
+    terminadoDesde:      '2027-01-01',
+  },
+};
+
+/* ===== Orígenes (?src=) y códigos · alineado con crecimiento/aliados-fiestas.md §4 ===== */
+const ORIGENES = {
+  bio:      { frase: 'Vengo de Instagram 📸',             codigo: 'BIO' },
+  tiktok:   { frase: 'Vengo de TikTok 🎵',                codigo: 'TIKTOK' },
+  barberia: { frase: 'Vengo de la barbería 💈',           codigo: 'BARBER' },
+  futbol:   { frase: 'Vengo de la cancha ⚽',              codigo: 'FUTBOL' },
+  gym:      { frase: 'Vengo del gimnasio 💪',              codigo: 'GYM' },
+  tattoo:   { frase: 'Vengo del estudio de tatuajes 🖋️',  codigo: 'TATTOO' },
+  futbol2:  { frase: 'Vengo de la cancha ⚽',              codigo: 'FUTBOL2' },
+  gym2:     { frase: 'Vengo del gimnasio 💪',              codigo: 'GYM2' },
+  tattoo2:  { frase: 'Vengo del estudio de tatuajes 🖋️',  codigo: 'TATTOO2' },
+  urbano:   { frase: null /* se arma con urbanoNombre */,  codigo: 'URBANO' },
+  web:      { frase: 'Vengo de la página',                codigo: 'WEB' }, // sin parámetro o desconocido
+};
+const COMBOS = {
+  salimos: 'Quiero el Combo Salimos',
+  regalo:  'Quiero el Combo Regalo 🎁',
+  verano:  'Quiero el Conjunto Verano ☀️',
+  una:     'Quiero Una para estrenar 👕',
+  talle:   'Quiero que me ayuden con el talle. Mido ___ y peso ___',
+};
+
+/* ============================ LÓGICA ============================ */
+(function () {
+  const params = new URLSearchParams(location.search);
+  const PREVIEW = params.get('preview') === '1';
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+
+  // Dato utilizable: confirmado (o en preview, si tiene valor).
+  const ok = (d) => !!d && d.valor !== null && d.valor !== '' && (d.confirmado || PREVIEW);
+  const esPreview = (d) => PREVIEW && d && !d.confirmado;
+  const marcar = (el, d) => { if (el && esPreview(d)) el.classList.add('es-preview'); };
+  const mostrar = (el, si = true) => { if (el) el.hidden = !si; };
+  const pesos = (n) => '$' + Number(n).toLocaleString('es-AR');
+
+  // ---- Origen ----
+  const srcRaw = (params.get('src') || '').trim().toLowerCase();
+  const srcKey = Object.prototype.hasOwnProperty.call(ORIGENES, srcRaw) && srcRaw !== 'web' ? srcRaw : 'web';
+  const origen = ORIGENES[srcKey];
+  const fraseOrigen = srcKey === 'urbano'
+    ? (ok(ZAIX.urbanoNombre) && ZAIX.urbanoNombre.confirmado ? 'Vengo de ' + ZAIX.urbanoNombre.valor : 'Vengo de un negocio del barrio 🤝')
+    : origen.frase;
+
+  function mensaje(combo) {
+    // Regla de medición: el código SIEMPRE al final, entre paréntesis.
+    return ['Hola ZAIX 👋', fraseOrigen, COMBOS[combo], '(' + origen.codigo + ')'].join(' ');
+  }
+  function linkWA(combo) {
+    const num = String(ZAIX.whatsapp || '').replace(/\D/g, '');
+    return 'https://wa.me/' + num + '?text=' + encodeURIComponent(mensaje(combo));
+  }
+
+  $$('[data-wa]').forEach((a) => {
+    const combo = a.dataset.waCombo;
+    a.href = linkWA(combo);
+    a.dataset.waSrc = srcKey;
+    a.dataset.waCodigo = origen.codigo;
+    a.dataset.track = 'whatsapp_click';
+  });
+
+  // Evento de conversión para el analista (dataLayer / Vercel Analytics si están cargados).
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('[data-wa]');
+    if (!a) return;
+    const detalle = { event: 'whatsapp_click', combo: a.dataset.waCombo, ubicacion: a.dataset.waUbicacion, src: a.dataset.waSrc, codigo: a.dataset.waCodigo };
+    try { (window.dataLayer = window.dataLayer || []).push(detalle); } catch (_) {}
+    try { if (typeof window.va === 'function') window.va('event', { name: 'whatsapp_click', data: { combo: detalle.combo, ubicacion: detalle.ubicacion, src: detalle.src } }); } catch (_) {}
+  });
+
+  // ---- Fecha (Buenos Aires) y fase ----
+  function hoyBA() {
+    const f = params.get('fecha'); // para probar: ?fecha=2026-12-27
+    if (f && /^\d{4}-\d{2}-\d{2}$/.test(f)) return f;
+    return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Argentina/Buenos_Aires', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  }
+  const hoy = hoyBA();
+  const F = ZAIX.fases;
+  const fase = hoy >= F.terminadoDesde ? 'terminado' : hoy >= F.anioNuevoDesde ? 'anioNuevo' : 'fiestas';
+
+  // ---- Barbería ----
+  const conBarberia = ZAIX.barberia.activa && ZAIX.barberia.cortesDisponibles;
+  $$('[data-solo-barberia]').forEach((el) => mostrar(el, conBarberia));
+  if (!conBarberia) $('#validez-hero').textContent = 'Vale hasta el 31/12 o hasta que se termine el stock.';
+  if (conBarberia && ok(ZAIX.barberia.cupo)) {
+    const c = $('[data-cupo-hero]');
+    c.textContent = 'Cupo de ' + ZAIX.barberia.cupo.valor + ' cortes. ';
+    mostrar(c); marcar(c, ZAIX.barberia.cupo);
+  }
+
+  // Aliados nuevos en la tarjeta del Combo Salimos
+  const aliadosOk = ZAIX.aliados.filter((a) => a.confirmado && a.nombre && a.beneficio);
+  if (conBarberia && aliadosOk.length && ZAIX.beneficioAliadosNuevos.confirmado && ZAIX.beneficioAliadosNuevos.valor) {
+    $('#salimos-beneficio').textContent = '+ Un beneficio en un negocio del barrio: corte gratis en @sangredebarrio22 💈 o ' + ZAIX.beneficioAliadosNuevos.valor + '.';
+  }
+
+  // ---- Precios ----
+  let hayPrecio = false;
+  Object.keys(ZAIX.precios).forEach((k) => {
+    const d = ZAIX.precios[k];
+    if (!ok(d)) return;
+    if (d.confirmado) hayPrecio = true;
+    $$('[data-precio="' + k + '"]').forEach((el) => { el.textContent = pesos(d.valor); });
+    $$('[data-precio-linea="' + k + '"]').forEach((el) => { mostrar(el); marcar(el, d); });
+  });
+
+  // ---- Titular, etiqueta y bajada según fase ----
+  const titular = $('#titular'), bajada = $('#bajada'), etiqueta = $('#etiqueta');
+  const bajadaBase = hayPrecio || PREVIEW
+    ? 'Remeras ZAIX en algodón premium, con el precio a la vista y envíos en CABA. Elegís el combo, nos escribís y listo.'
+    : 'Remeras ZAIX en algodón premium y envíos en CABA. Elegís el combo, nos escribís y listo.';
+  bajada.textContent = bajadaBase;
+  if (!ZAIX.barberia.activa || !ZAIX.barberia.cortesDisponibles) titular.textContent = 'Tu ropa de verano, armada en un mensaje 📲';
+
+  if (fase === 'anioNuevo') {
+    etiqueta.textContent = 'Combos para Año Nuevo · hasta el 31/12';
+    titular.textContent = '¿Qué te ponés para el 31? 🥂';
+    const an = ZAIX.fechasCorte.anioNuevo;
+    bajada.textContent = ok(an) && hoy < F.ocultarAnioNuevoDesde
+      ? 'Si pagás hasta el ' + an.valor + ', te llega antes de Año Nuevo. Remeras ZAIX y envíos en CABA.'
+      : 'Remeras ZAIX y envíos en CABA.';
+    if (ok(an) && hoy < F.ocultarAnioNuevoDesde) marcar(bajada, an);
+    // Orden: Conjunto Verano, Combo Salimos, Una para estrenar, Combo Regalo
+    const g = $('#grilla-combos');
+    ['verano', 'salimos', 'una', 'regalo'].forEach((k) => g.appendChild($('[data-combo="' + k + '"]', g)));
+  }
+  if (fase === 'terminado') {
+    mostrar(etiqueta, false);
+    mostrar($('#banner-fin'));
+  }
+
+  // ---- Horario ----
+  if (ok(ZAIX.horario)) { const h = $('[data-horario]'); h.textContent = ' · Respondemos ' + ZAIX.horario.valor; mostrar(h); marcar(h, ZAIX.horario); }
+
+  // ---- Conjunto Verano / amigo invisible ----
+  if (ok(ZAIX.shortFresco) && ZAIX.shortFresco.valor) { const v = $('#verano-texto'); v.textContent = 'Tela fresca y liviana para salir con 35°.'; marcar(v, ZAIX.shortFresco); }
+  if (ok(ZAIX.amigoInvisible) && ZAIX.amigoInvisible.valor) { const ai = $('#amigo-invisible'); mostrar(ai); marcar(ai, ZAIX.amigoInvisible); }
+
+  // ---- Talles ----
+  if (ok(ZAIX.talles.disponibles)) { const t = $('#talles-disponibles'); t.textContent = 'Talles disponibles: ' + ZAIX.talles.disponibles.valor; mostrar(t); marcar(t, ZAIX.talles.disponibles); }
+  if (ok(ZAIX.talles.medidas)) {
+    const cuerpo = $('#tabla-talles-cuerpo');
+    Object.entries(ZAIX.talles.medidas.valor).forEach(([talle, [pecho, largo]]) => {
+      const tr = document.createElement('tr');
+      [talle, pecho + ' cm', largo + ' cm'].forEach((txt, i) => {
+        const td = document.createElement(i === 0 ? 'th' : 'td');
+        if (i === 0) td.scope = 'row';
+        td.className = 'px-3 py-2' + (i === 0 ? ' font-display text-lg' : '');
+        td.textContent = txt; tr.appendChild(td);
+      });
+      cuerpo.appendChild(tr);
+    });
+    mostrar($('#tabla-talles')); marcar($('#tabla-talles'), ZAIX.talles.medidas);
+  }
+
+  // ---- Envíos ----
+  const E = ZAIX.envio;
+  if (ok(E.como) && ok(E.costo) && ok(E.dias)) {
+    const el = $('#envio-detalle');
+    el.textContent = E.como.valor + ' · Costo: ' + pesos(E.costo.valor) + ' · Llega en ' + E.dias.valor + ' días.';
+    if (esPreview(E.como) || esPreview(E.costo) || esPreview(E.dias)) el.classList.add('es-preview');
+  }
+
+  // ---- Fechas de corte ----
+  const N = ZAIX.fechasCorte.navidad, A = ZAIX.fechasCorte.anioNuevo;
+  const verNavidad = ok(N) && hoy < F.ocultarNavidadDesde && fase === 'fiestas';
+  const verAnio = ok(A) && hoy < F.ocultarAnioNuevoDesde && fase !== 'terminado';
+  if (verNavidad) { const el = $('#corte-navidad'); el.textContent = '🎄 Navidad: si pagás hasta el ' + N.valor + ', te llega antes del 24.'; mostrar(el); marcar(el, N); }
+  if (verAnio) { const el = $('#corte-anionuevo'); el.textContent = '🥂 Año Nuevo: si pagás hasta el ' + A.valor + ', te llega antes del 31.'; mostrar(el); marcar(el, A); }
+  mostrar($('#bloque-fechas'), verNavidad || verAnio);
+
+  // ---- Cambio de talle (sale solo con condiciones confirmadas) ----
+  if (ok(ZAIX.cambio)) { $('#cambio-condiciones').textContent = ZAIX.cambio.valor; mostrar($('#bloque-cambio')); marcar($('#bloque-cambio'), ZAIX.cambio); }
+
+  // ---- Aliados ----
+  const lista = $('#lista-aliados');
+  const fila = (nombre, que, beneficio, prev) => {
+    const li = document.createElement('li');
+    li.className = 'rounded-xl border border-linea bg-carbon p-4' + (prev ? ' es-preview' : '');
+    const n = document.createElement('p'); n.className = 'font-bold'; n.textContent = nombre;
+    const q = document.createElement('p'); q.className = 'text-sm text-white/60'; q.textContent = que;
+    const b = document.createElement('p'); b.className = 'mt-2 font-semibold text-white'; b.textContent = beneficio;
+    li.append(n, q, b); lista.appendChild(li);
+  };
+  if (conBarberia) {
+    const B = ZAIX.barberia;
+    fila('@sangredebarrio22', 'Barbería' + (ok(B.barrio) ? ' · ' + B.barrio.valor : ''),
+         '1 corte gratis' + (ok(B.cupo) ? ' · cupo de ' + B.cupo.valor + ' cortes' : ''),
+         esPreview(B.barrio) && ok(B.barrio) || esPreview(B.cupo) && ok(B.cupo));
+  }
+  ZAIX.aliados.filter((a) => a.nombre && a.beneficio && (a.confirmado || PREVIEW))
+    .forEach((a) => fila(a.nombre, a.tipo, a.beneficio, !a.confirmado));
+  mostrar($('#aliados'), lista.children.length > 0);
+  const C = ZAIX.canje;
+  if (ok(C.dias) && ok(C.hasta)) { const el = $('#aliados-canje'); el.textContent = 'Canje: ' + C.dias.valor + ' hasta el ' + C.hasta.valor + '.'; mostrar(el); if (esPreview(C.dias) || esPreview(C.hasta)) el.classList.add('es-preview'); }
+
+  // ---- Fotos de combos (placeholder elegante si no hay foto) ----
+  const remera = (x, y, s, o) => '<g transform="translate(' + x + ' ' + y + ') scale(' + s + ')" opacity="' + o + '"><path d="M-38 -50 L-14 -58 Q0 -46 14 -58 L38 -50 L60 -24 L44 -10 L34 -20 L34 58 L-34 58 L-34 -20 L-44 -10 L-60 -24 Z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></g>';
+  const short = (x, y, s, o) => '<g transform="translate(' + x + ' ' + y + ') scale(' + s + ')" opacity="' + o + '"><path d="M-34 -30 L34 -30 L40 34 L6 34 L0 0 L-6 34 L-40 34 Z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></g>';
+  const dibujos = {
+    '1': remera(100, 118, 1.15, .9),
+    '2': remera(78, 112, 0.95, .45) + remera(122, 128, 0.95, .9),
+    '3': remera(66, 108, 0.8, .35) + remera(100, 120, 0.8, .6) + remera(134, 132, 0.8, .95),
+    'conjunto': remera(100, 96, 0.85, .9) + short(100, 176, 0.75, .9),
+  };
+  const etiquetas = { '1': '1×', '2': '2×', '3': '3×', 'conjunto': '+' };
+  $$('[data-foto]').forEach((box) => {
+    const k = box.dataset.foto, src = ZAIX.fotos[k];
+    const titulo = box.closest('article').querySelector('h3').textContent.replace(/[^\p{L}\s]/gu, '').trim();
+    if (src) {
+      box.innerHTML = ''; box.className = 'aspect-[4/5]';
+      const img = new Image();
+      img.src = src; img.alt = titulo + ': prendas ZAIX'; img.loading = 'lazy'; img.decoding = 'async';
+      img.width = 1080; img.height = 1350; img.className = 'h-full w-full object-cover';
+      box.appendChild(img);
+    } else {
+      box.className += ' placeholder-foto relative overflow-hidden';
+      box.setAttribute('role', 'img');
+      box.setAttribute('aria-label', titulo + ' (foto próximamente)');
+      box.innerHTML =
+        '<div class="grano absolute inset-0"></div>' +
+        '<span class="absolute -right-2 -bottom-6 font-display text-[9rem] leading-none text-white/[.06] select-none">ZAIX</span>' +
+        '<span class="absolute left-4 top-4 font-display text-5xl text-rojo leading-none">' + etiquetas[box.dataset.prendas] + '</span>' +
+        '<svg viewBox="0 0 200 250" class="absolute inset-0 m-auto h-[70%] w-[70%]" aria-hidden="true">' + dibujos[box.dataset.prendas] + '</svg>' +
+        '<span class="absolute left-4 bottom-4 text-[10px] font-bold uppercase tracking-[.25em] text-white/50">Algodón premium · CABA</span>';
+    }
+  });
+
+  // ---- Fotos de clientes (bloque se activa con 3 o más) ----
+  if (ZAIX.fotosClientes.length >= 3) {
+    const g = $('#grilla-clientes');
+    ZAIX.fotosClientes.forEach((f) => {
+      const img = new Image(); img.src = f.src; img.alt = f.alt || 'Cliente con ropa ZAIX'; img.loading = 'lazy'; img.decoding = 'async';
+      img.className = 'aspect-[4/5] w-full rounded-xl object-cover'; g.appendChild(img);
+    });
+    mostrar($('#clientes'));
+  }
+
+  // ---- Pie ----
+  if (ok(ZAIX.tiktok)) {
+    const u = String(ZAIX.tiktok.valor).replace(/^@/, '');
+    const l = $('#pie-tiktok-link'); l.href = 'https://www.tiktok.com/@' + u; l.textContent = '@' + u;
+    mostrar($('#pie-tiktok')); marcar($('#pie-tiktok'), ZAIX.tiktok);
+  }
+
+  if (PREVIEW) mostrar($('#aviso-preview'));
+})();
+</script>
+</body>
+</html>
